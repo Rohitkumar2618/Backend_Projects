@@ -1,0 +1,19 @@
+==> Authentication
+
+==> register { 1.user ka data save krna , 2. token user ko dena }
+==> login
+==> logout
+==> [ OTP based registration]
+
+==> Post 
+    ==> Create 
+    ==> Able to see feed
+    ==> like posts ( Collection Type)
+    ==> Save posts
+
+
+==> Users
+    ==> Followers
+    ==> Following
+
+
